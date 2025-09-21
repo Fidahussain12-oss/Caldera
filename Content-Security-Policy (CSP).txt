@@ -1,0 +1,4 @@
+Content-Security-Policy (CSP)
+Strict-Transport-Security (HSTS)
+X-Content-Type-Options
+Referrer-Policy
